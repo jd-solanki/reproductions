@@ -4,7 +4,7 @@ The script mints an ephemeral token, opens one Live API session with it and asks
 
 | | |
 | --- | --- |
-| Upstream | <the issue URL, filled in at step 3> |
+| Upstream | https://github.com/googleapis/js-genai/issues/2250 |
 | `@google/genai` | 3.7.0 |
 | `node` / `pnpm` | 24.20.0 / 9.15.4 |
 | API version | `v1beta` |
