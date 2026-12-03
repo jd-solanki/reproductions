@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Upstream | <filled in after filing> |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6112 |
 | `@vite-hub/codemods` | 0.7.0 |
 | `@vite-hub/blob` | 0.7.0 |
 | `node` / `pnpm` | 24.20.0 / 9.15.4 |
