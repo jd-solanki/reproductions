@@ -4,7 +4,7 @@ A pnpm workspace: `apps/web` is a NuxtHub 0.10 app that extends the workspace la
 
 | | |
 | --- | --- |
-| Upstream | (filled in after filing) |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6113 |
 | `@vite-hub/codemods` | 0.7.0 |
 | `node` / `pnpm` | 24.20.0 / 9.15.4 |
 
