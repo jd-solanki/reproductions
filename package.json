@@ -1,0 +1,8 @@
+{
+  "name": "repro-vite-hub-codemods-nuxt-better-auth-refuses",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  }
+}
