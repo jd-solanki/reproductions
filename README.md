@@ -5,7 +5,7 @@ The app's Database Definition has an `order` table with a foreign key and a `def
 
 | | |
 | --- | --- |
-| Upstream | <filled in after filing> |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6118 |
 | `vite-hub` / `@vite-hub/auth` / `@vite-hub/database` | 0.7.0 |
 | `better-auth` | 1.7.29 |
 | `drizzle-orm` / `drizzle-kit` | 1.0.0-rc.6 |
