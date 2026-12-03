@@ -6,7 +6,7 @@ to `requireAuth()` or `useAuth()` from `vite-hub/auth/server` fails the type che
 
 | | |
 | --- | --- |
-| Upstream | (filled in after filing) |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6117 |
 | `vite-hub` / `@vite-hub/auth` | 0.7.0 |
 | `nuxt` | 4.7.1 |
 | `better-auth` | 1.7.29 |
