@@ -4,7 +4,7 @@ A Nuxt app with one `fs` Blob store and a route that calls `blob.sign('hello.txt
 
 | | |
 | --- | --- |
-| Upstream | <the issue URL, filled in at step 3> |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6120 |
 | `vite-hub` / `@vite-hub/blob` | 0.7.0 |
 | `nuxt` | 4.7.1 |
 | `node` / `pnpm` | 24.20.0 / 11.8.0 |
