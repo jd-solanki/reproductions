@@ -1,0 +1,12 @@
+{
+  "name": "google-genai-live-ephemeral-token-socket-closed-at-600s-no-goaway",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs --auth=token",
+    "control": "node repro.mjs --auth=key"
+  },
+  "dependencies": {
+    "@google/genai": "3.7.0"
+  }
+}

@@ -1,0 +1,4 @@
+packages:
+  - '.'
+minimumReleaseAgeExclude:
+  - '@google/genai@3.7.0'
