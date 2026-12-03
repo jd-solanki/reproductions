@@ -1,0 +1,16 @@
+{
+  "name": "vite-hub-blob-sign-nuxt-app-secret",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@vite-hub/blob": "0.7.0",
+    "nitro": "3.0.261103-rc",
+    "nuxt": "4.7.1",
+    "vite-hub": "0.7.0",
+    "vue": "^3.5.46"
+  }
+}
