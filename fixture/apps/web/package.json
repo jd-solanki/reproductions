@@ -1,0 +1,12 @@
+{
+  "name": "web",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@nuxthub/core": "0.10.13",
+    "@repro/layer": "workspace:*",
+    "drizzle-orm": "1.0.0-rc.6",
+    "nitro": "^3.0.261103-rc",
+    "nuxt": "^4.7.1"
+  }
+}
