@@ -5,7 +5,7 @@ Nitro auto-import in `server/auth.ts`. `nuxt typecheck` fails with `Cannot find 
 
 | | |
 | --- | --- |
-| Upstream | (filled in after filing) |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6116 |
 | `vite-hub` / `@vite-hub/auth` | 0.7.0 |
 | `nuxt` | 4.7.1 |
 | `better-auth` | 1.7.29 |
