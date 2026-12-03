@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| Upstream | _filed next_ |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6111 |
 | `@vite-hub/codemods` | 0.7.0 |
 | `@nuxthub/core` (fixture) | 0.10.13 |
 | `node` / `pnpm` | 24.20.0 / 9.15.4 |
