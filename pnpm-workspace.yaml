@@ -1,0 +1,10 @@
+minimumReleaseAgeExclude:
+  - '@vite-hub/auth@0.7.0'
+  - '@vite-hub/bundle@0.7.0'
+  - '@vite-hub/cli@0.7.0'
+  - '@vite-hub/database@0.7.0'
+  - '@vite-hub/env@0.7.0'
+  - '@vite-hub/runtime@0.7.0'
+  - '@vite-hub/source@0.7.0'
+  - '@vite-hub/web-container@0.7.0'
+  - vite-hub@0.7.0
