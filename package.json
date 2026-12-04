@@ -1,0 +1,20 @@
+{
+  "name": "vite-hub-auth-wide-event-user",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000 --strictPort",
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@vite-hub/auth": "0.8.0",
+    "@vite-hub/database": "0.8.0",
+    "better-auth": "1.7.29",
+    "drizzle-orm": "1.0.0-rc.6",
+    "evlog": "^2.39.0",
+    "h3": "2.0.8",
+    "nitro": "3.0.261103-rc",
+    "vite": "^8.4.1",
+    "vite-hub": "0.8.0"
+  }
+}
