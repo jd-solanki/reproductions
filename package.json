@@ -1,0 +1,16 @@
+{
+  "name": "vite-hub-database-postgresjs-pglite-fallback",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.17",
+    "@vite-hub/database": "0.8.0",
+    "drizzle-orm": "1.0.0-rc.6",
+    "postgres": "^4.1.1",
+    "vite": "^8.4.1",
+    "vite-hub": "0.8.0"
+  }
+}
