@@ -4,7 +4,7 @@ A Vite app with one Postgres Database on the default postgres.js driver: `connec
 
 | | |
 | --- | --- |
-| Upstream | <filled in at filing> |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6249 |
 | `vite-hub` / `@vite-hub/database` | 0.8.0 |
 | `@electric-sql/pglite` | 0.5.17 |
 | `node` / `pnpm` | 24.20.0 / 12.23.0 |
