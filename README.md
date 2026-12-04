@@ -4,7 +4,7 @@ A Nuxt app with `vite-hub/nuxt`, a Vite plugin that contributes one table, and n
 
 | | |
 | --- | --- |
-| Upstream | <filled in after filing> |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6264 |
 | `@vite-hub/database` / `vite-hub` | 0.8.0 |
 | `nuxt` / `@nuxt/test-utils` | 4.7.1 / 4.4.0 |
 | `node` / `pnpm` | 24.20.0 / 12.23.0 |
