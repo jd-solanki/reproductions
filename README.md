@@ -4,7 +4,7 @@ A Vite app with ViteHub Auth (email and password) and Logs (`vitehub({ logs: tru
 
 | | |
 | --- | --- |
-| Upstream | <the issue URL, filled in at step 3> |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6262 |
 | `vite-hub` / `@vite-hub/auth` | 0.8.0 |
 | `better-auth` / `evlog` / `nitro` | 1.7.29 / 2.39.0 / 3.0.261103-rc |
 | `node` / `pnpm` | 24.20.0 / 9.15.4 |
