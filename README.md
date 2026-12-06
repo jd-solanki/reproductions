@@ -4,7 +4,7 @@ A Nuxt app on the `cloudflare` host with a shared, atomic KV store (Upstash) and
 
 | | |
 | --- | --- |
-| Upstream | TBD |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6388 |
 | `vite-hub` | 0.9.0 |
 | `nuxt` / `nitro` / `@upstash/redis` | 4.7.1 / 3.0.261103-rc / 1.41.1 |
 | `node` / `pnpm` | 24.15.0 / 9.15.4 |
