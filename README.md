@@ -4,7 +4,7 @@ A Nuxt app on the `cloudflare` host with `rateLimit: true` and no KV, so ViteHub
 
 | | |
 | --- | --- |
-| Upstream | TBD |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6507 |
 | `vite-hub` / `@vite-hub/rate-limit` | 0.10.0 / 0.10.0 |
 | `nuxt` / `nitro` | 4.7.1 / 3.0.261103-rc |
 | `node` / `pnpm` / `wrangler` | 24.15.0 / 9.15.4 / 4.172.0 |
