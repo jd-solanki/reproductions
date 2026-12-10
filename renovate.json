@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["group:monorepos"],
+  "enabledManagers": ["npm"],
+  "packageRules": [
+    { "matchPackageNames": ["drizzle-orm"], "allowedVersions": "<=0.45.2" },
+    { "matchPackageNames": ["drizzle-kit"], "allowedVersions": "<=0.31.10" },
+    { "matchPackageNames": ["drizzle-zod"], "allowedVersions": "<=0.8.2" }
+  ]
+}

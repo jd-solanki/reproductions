@@ -1,0 +1,11 @@
+{
+  "name": "renovate-drizzle-orm-monorepo-repro",
+  "private": true,
+  "dependencies": {
+    "drizzle-orm": "0.45.0",
+    "drizzle-zod": "0.8.1"
+  },
+  "devDependencies": {
+    "drizzle-kit": "0.31.8"
+  }
+}
