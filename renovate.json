@@ -1,0 +1,10 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["group:monorepos"],
+  "enabledManagers": ["npm"],
+  "packageRules": [
+    { "matchPackageNames": ["varlock"], "allowedVersions": "<=1.26.0" },
+    { "matchPackageNames": ["@varlock/vite-integration"], "allowedVersions": "<=1.5.7" },
+    { "matchPackageNames": ["@varlock/aws-secrets-plugin"], "allowedVersions": "<=1.3.1" }
+  ]
+}
