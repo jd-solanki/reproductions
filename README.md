@@ -5,7 +5,7 @@ it has a switch. `nuxt dev` prints `NUXT_B9001`.
 
 | | |
 | --- | --- |
-| Upstream | not filed yet |
+| Upstream | https://github.com/harlan-zw/nuxt-seo/issues/761 |
 | `@nuxtjs/seo` | 6.2.0 |
 | `nuxt` / `nitro` | 4.7.1 / 3.0.261103-rc |
 | `node` / `pnpm` | 24.15.0 / 9.15.4 |
