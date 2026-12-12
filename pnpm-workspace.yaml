@@ -1,0 +1,7 @@
+packages:
+  - .
+minimumReleaseAgeExclude:
+  - '@vite-hub/*'
+  - vite-hub
+allowBuilds:
+  esbuild: true

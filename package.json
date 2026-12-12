@@ -1,0 +1,23 @@
+{
+  "name": "vite-hub-auth-organization-teams-tables",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "vitehub database generate",
+    "migrate": "vitehub database migrate",
+    "dev": "vite --port 3000 --strictPort",
+    "repro": "pnpm generate && pnpm migrate && node repro.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.17",
+    "@vite-hub/auth": "0.11.0",
+    "@vite-hub/database": "0.11.0",
+    "better-auth": "1.7.29",
+    "drizzle-kit": "1.0.0-rc.6",
+    "drizzle-orm": "1.0.0-rc.6",
+    "nitro": "3.0.261103-rc",
+    "postgres": "^4.0.0",
+    "vite": "^8.4.1",
+    "vite-hub": "0.11.0"
+  }
+}
