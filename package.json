@@ -1,0 +1,15 @@
+{
+  "name": "repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@nuxtjs/seo": "6.2.0",
+    "nitro": "3.0.261103-rc",
+    "nuxt": "4.7.1",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  }
+}
