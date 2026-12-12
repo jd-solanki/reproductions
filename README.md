@@ -5,7 +5,7 @@ two warnings about a rule the app did not write.
 
 | | |
 | --- | --- |
-| Upstream | not filed yet |
+| Upstream | https://github.com/harlan-zw/nuxt-ai-ready/issues/298 |
 | `nuxt-ai-ready` | 3.7.0 |
 | `nuxt` / `nitro` | 4.7.1 / 3.0.261103-rc |
 | `node` / `pnpm` | 24.15.0 / 9.15.4 |
