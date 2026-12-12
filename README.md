@@ -4,7 +4,7 @@ The Auth Definition uses `authDatabase()` and Better Auth's organization plugin 
 
 | | |
 | --- | --- |
-| Upstream | (filled in after filing) |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6849 |
 | `vite-hub` / `@vite-hub/auth` / `@vite-hub/database` | 0.11.0 |
 | `better-auth` | 1.7.29 |
 | `drizzle-orm` / `drizzle-kit` | 1.0.0-rc.6 |
