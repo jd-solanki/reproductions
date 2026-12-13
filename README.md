@@ -4,7 +4,7 @@ One owner calls `/organization/invite-member` twice at once for one address. Bot
 
 | | |
 | --- | --- |
-| Upstream | (to be filed) |
+| Upstream | https://github.com/better-auth/better-auth/issues/13370 |
 | `better-auth` | 1.7.30 |
 | Database | Postgres 18 (Docker), `pg` pool |
 | `node` / `pnpm` | 24.15.0 / 9.15.4 |
