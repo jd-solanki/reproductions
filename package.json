@@ -1,0 +1,12 @@
+{
+  "name": "better-auth-concurrent-duplicate-invitations",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "docker compose up -d --wait && node repro.mjs"
+  },
+  "dependencies": {
+    "better-auth": "1.7.30",
+    "pg": "^8.16.3"
+  }
+}
