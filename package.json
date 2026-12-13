@@ -1,0 +1,20 @@
+{
+  "name": "vite-hub-auth-hook-request-logger",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3917 --strictPort",
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@vite-hub/auth": "0.12.0",
+    "@vite-hub/database": "0.12.0",
+    "better-auth": "1.7.30",
+    "drizzle-orm": "1.0.0-rc.6",
+    "evlog": "^2.39.0",
+    "h3": "2.0.8",
+    "nitro": "3.0.261103-rc",
+    "vite": "^8.4.1",
+    "vite-hub": "0.12.0"
+  }
+}
