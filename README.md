@@ -4,7 +4,7 @@ The app's `beforeCreateInvitation` hook refuses every invitation. A new invitati
 
 | | |
 | --- | --- |
-| Upstream | (to be filed) |
+| Upstream | https://github.com/better-auth/better-auth/issues/13369 |
 | `better-auth` | 1.7.30 |
 | Database | in-memory SQLite |
 | `node` / `pnpm` | 24.15.0 / 9.15.4 |
