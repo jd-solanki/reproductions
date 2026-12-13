@@ -4,7 +4,7 @@ A Vite app with ViteHub Auth and `vitehub({ logs: true })`, which registers evlo
 
 | | |
 | --- | --- |
-| Upstream | (to be filed) |
+| Upstream | https://github.com/vite-hub/vitehub/issues/6946 |
 | `vite-hub` / `@vite-hub/auth` | 0.12.0 |
 | `better-auth` / `evlog` / `nitro` | 1.7.30 / 2.39.0 / 3.0.261103-rc |
 | `node` / `pnpm` | 24.15.0 / 9.15.4 |
