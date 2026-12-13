@@ -4,7 +4,7 @@ Two calls to `/organization/create` with the same slug run at once. The unique c
 
 | | |
 | --- | --- |
-| Upstream | (to be filed) |
+| Upstream | https://github.com/better-auth/better-auth/issues/13371 |
 | `better-auth` | 1.7.30 |
 | Database | Postgres 18 (Docker), `pg` pool |
 | `node` / `pnpm` | 24.15.0 / 9.15.4 |
