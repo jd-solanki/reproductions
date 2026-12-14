@@ -4,7 +4,7 @@ A Vite app with `authDatabase()` on Postgres and `organization({ dynamicAccessCo
 
 | | |
 | --- | --- |
-| Upstream | (to be filed) |
+| Upstream | https://github.com/vite-hub/vitehub/issues/7011 |
 | `vite-hub` / `@vite-hub/auth` / `@vite-hub/database` | pkg.pr.new build of `e46ee8e7` (`main`) |
 | `better-auth` | 1.7.30 |
 | Database | Postgres 18 (Docker) |
