@@ -1,0 +1,14 @@
+{
+  "name": "repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node repro.mjs"
+  },
+  "dependencies": {
+    "@polar-sh/better-auth": "^3.0.2",
+    "@polar-sh/sdk": "^1.6.0",
+    "better-auth": "^1.7.30",
+    "zod": "^4.6.7"
+  }
+}
