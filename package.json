@@ -1,0 +1,23 @@
+{
+  "name": "vite-hub-auth-organization-role-unique",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "vitehub database generate",
+    "migrate": "vitehub database migrate",
+    "dev": "vite --port 3917 --strictPort",
+    "repro": "docker compose up -d --wait && pnpm generate && pnpm migrate && node repro.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.17",
+    "@vite-hub/auth": "https://pkg.pr.new/vite-hub/vitehub/@vite-hub/auth@e46ee8e7",
+    "@vite-hub/database": "https://pkg.pr.new/vite-hub/vitehub/@vite-hub/database@e46ee8e7",
+    "better-auth": "1.7.30",
+    "drizzle-kit": "1.0.0-rc.6",
+    "drizzle-orm": "1.0.0-rc.6",
+    "nitro": "3.0.261103-rc",
+    "postgres": "^4.0.0",
+    "vite": "^8.4.1",
+    "vite-hub": "https://pkg.pr.new/vite-hub/vitehub/vite-hub@e46ee8e7"
+  }
+}

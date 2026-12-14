@@ -1,0 +1,10 @@
+packages:
+  - .
+minimumReleaseAgeExclude:
+  - '@vite-hub/*'
+  - vite-hub
+allowBuilds:
+  esbuild: true
+
+# pkg.pr.new builds depend on other pkg.pr.new builds.
+blockExoticSubdeps: false

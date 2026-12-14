@@ -1,0 +1,5 @@
+node_modules
+.vitehub
+.output
+.nitro
+server/databases/default/migrations
