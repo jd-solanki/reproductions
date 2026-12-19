@@ -5,7 +5,7 @@ the user. The plugin looks for another owner to promote, and a one-person organi
 
 | | |
 | --- | --- |
-| Upstream | Not reported yet. Polar takes reports through its dashboard, not GitHub issues |
+| Upstream | Reported through Polar's dashboard on 2026-12-19. Polar has no public issue tracker, so there is no URL |
 | `@polar-sh/better-auth` | 3.0.2 |
 | `@polar-sh/sdk` | 1.6.0 |
 | `better-auth` | 1.7.30 |
