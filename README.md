@@ -6,7 +6,7 @@ but never finishes.
 
 | | |
 | --- | --- |
-| Upstream | <the issue URL, filled in at step 3> |
+| Upstream | https://github.com/nitrojs/nitro/issues/5313 |
 | `nitro` | 3.0.261211-rc |
 | `wrangler` | 4.176.0 |
 | `node` / `pnpm` | v24.15.0 / 9.15.4 |
