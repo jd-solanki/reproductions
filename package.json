@@ -1,0 +1,17 @@
+{
+  "name": "repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "base": "workspace:*",
+    "nuxt": "4.7.1"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vue-tsc": "3.4.3"
+  }
+}

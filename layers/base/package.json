@@ -1,0 +1,9 @@
+{
+  "name": "base",
+  "private": true,
+  "type": "module",
+  "main": "./nuxt.config.ts",
+  "dependencies": {
+    "@nuxtjs/color-mode": "4.2.0"
+  }
+}
