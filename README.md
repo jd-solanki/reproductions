@@ -4,7 +4,7 @@ A Nuxt app on Nitro v3 with `@nuxt/content` v3, one content page and `nuxt-ai-re
 
 | | |
 | --- | --- |
-| Upstream | TBD |
+| Upstream | https://github.com/harlan-zw/nuxt-ai-ready/issues/302 |
 | `nuxt-ai-ready` | 3.7.1 |
 | `node` / `pnpm` | 24.15.0 / 12.30.1 |
 
