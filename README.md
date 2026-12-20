@@ -4,7 +4,7 @@ The app extends a local Layer (`layers/base`, a workspace package) that depends 
 
 | | |
 | --- | --- |
-| Upstream | TBD |
+| Upstream | https://github.com/nuxt/nuxt/issues/37653 |
 | `nuxt` | 4.7.1 (`vue-tsc` 3.4.3, `typescript` 6.0.3) |
 | `node` / `pnpm` | 24.15.0 / 12.30.1 |
 
