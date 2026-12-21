@@ -5,7 +5,7 @@ After `vitest run` in the same folder, it answers 503 until the dev server resta
 
 | | |
 | --- | --- |
-| Upstream | not filed yet |
+| Upstream | https://github.com/vite-hub/vitehub/issues/7821 |
 | `vite-hub`, `@vite-hub/rate-limit` | 0.17.0 (0.14.0 fails too) |
 | `nuxt` / `@nuxt/test-utils` | 4.7.1 / 4.5.0 |
 | `node` / `pnpm` | v24.15.0 / 9.15.4 |
