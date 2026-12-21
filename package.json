@@ -1,0 +1,16 @@
+{
+  "name": "repro",
+  "private": true,
+  "type": "module",
+  "scripts": { "repro": "node repro.mjs" },
+  "dependencies": {
+    "@nuxt/test-utils": "4.5.0",
+    "@vite-hub/rate-limit": "0.17.0",
+    "happy-dom": "latest",
+    "nitro": "3.0.261103-rc",
+    "nuxt": "4.7.1",
+    "vite-hub": "0.17.0",
+    "vitest": "latest",
+    "wrangler": "latest"
+  }
+}
