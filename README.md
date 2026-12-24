@@ -4,7 +4,7 @@ A plugin contributes a table with a `vector` column, and a SQL file that turns o
 
 | | |
 | --- | --- |
-| Upstream | Not filed yet |
+| Upstream | https://github.com/vite-hub/vitehub/issues/7978 |
 | `vite-hub`, `@vite-hub/database` | 0.17.0 |
 | `node` / `pnpm` | 24.15.0 / 9.15.4 |
 
