@@ -6,7 +6,7 @@ imports `ws`, installed with pnpm's default strict layout. The build exits 0, bu
 
 | | |
 | --- | --- |
-| Upstream | to be filed |
+| Upstream | https://github.com/nuxt-modules/og-image/issues/882 |
 | `nuxt-og-image` | 7.4.1 |
 | `nuxt` | 4.7.1 |
 | `nitro` | 3.0.26122300 |
