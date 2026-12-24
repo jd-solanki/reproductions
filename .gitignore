@@ -1,0 +1,3 @@
+node_modules
+.vitehub
+server/databases/default/
