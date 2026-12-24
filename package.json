@@ -1,0 +1,17 @@
+{
+  "name": "repro-nuxt-og-image-mocked-exports-unresolved",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "scripts": {
+    "build": "nuxt build",
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "nitro": "3.0.26122300",
+    "nuxt": "4.7.1",
+    "nuxt-og-image": "7.4.1",
+    "wrangler": "4.177.0",
+    "ws": "8.23.4"
+  }
+}
