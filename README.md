@@ -4,7 +4,7 @@ A Nuxt app with one MCP server, one tool and a prerendered home page. `nuxt buil
 
 | | |
 | --- | --- |
-| Upstream | to be filed |
+| Upstream | https://github.com/nuxt-modules/mcp-toolkit/issues/656 |
 | `@nuxtjs/mcp-toolkit` | 1.0.0-beta.16 |
 | `nuxt` | 4.7.1 |
 | `nitro` | 3.0.26122300 (3.0.261103-rc fails the same way) |
