@@ -1,0 +1,15 @@
+{
+  "name": "mcp-toolkit-prerender-route-conflict",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "@nuxtjs/mcp-toolkit": "1.0.0-beta.16",
+    "nitro": "3.0.26122300",
+    "nuxt": "4.7.1"
+  }
+}
