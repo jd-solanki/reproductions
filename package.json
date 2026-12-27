@@ -1,0 +1,14 @@
+{
+  "name": "vite-hub-auth-unused-mcp-clients-limit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node --test repro.test.mjs"
+  },
+  "dependencies": {
+    "@better-auth/oauth-provider": "1.7.32",
+    "@vite-hub/auth": "0.17.1",
+    "better-auth": "1.7.32",
+    "drizzle-orm": "1.0.0-rc.6"
+  }
+}
