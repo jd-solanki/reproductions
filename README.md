@@ -4,7 +4,7 @@ A Better Auth instance with `mcpOAuth()` on in-memory SQLite holds 500 old OAuth
 
 | | |
 | --- | --- |
-| Upstream | to be filed |
+| Upstream | https://github.com/vite-hub/vitehub/issues/8350 |
 | `@vite-hub/auth` | 0.17.1 |
 | `better-auth` / `@better-auth/oauth-provider` | 1.7.32 |
 | `node` / `pnpm` | 24.15.0 / 9.15.4 |
