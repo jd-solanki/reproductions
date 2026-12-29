@@ -4,7 +4,7 @@ A Nuxt app with one Postgres Database and one route that runs `select 1`. It use
 
 | | |
 | --- | --- |
-| Upstream | to be filed |
+| Upstream | https://github.com/vite-hub/vitehub/issues/8464 |
 | `vite-hub` / `@vite-hub/database` | 0.18.0 |
 | `nuxt` / `nitro` | 4.7.1 / 3.0.261103-rc |
 | `nitro-cloudflare-dev` / `postgres` | 0.2.2 / 4.4.0 |
