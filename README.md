@@ -5,7 +5,7 @@ Uploads to `private` answer 200 in `nuxt dev`. After `vitest run` in the same fo
 
 | | |
 | --- | --- |
-| Upstream | not filed yet |
+| Upstream | https://github.com/vite-hub/vitehub/issues/8521 |
 | `vite-hub`, `@vite-hub/blob` | 0.19.0 (0.17.1 and 0.18.0 fail too) |
 | `nuxt` / `nitro` / `vitest` | 4.7.1 / 3.0.26122300 / 5.1.2 |
 | `node` / `pnpm` | v24.15.0 / 9.15.4 |
