@@ -1,0 +1,21 @@
+{
+  "name": "vite-hub-database-postgres-dev-connection-leak",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "repro": "node repro.mjs",
+    "repro:limit": "node repro.mjs --limit"
+  },
+  "dependencies": {
+    "@vite-hub/database": "0.18.0",
+    "drizzle-kit": "1.0.0-rc.6",
+    "drizzle-orm": "1.0.0-rc.6",
+    "nitro": "3.0.261103-rc",
+    "nitro-cloudflare-dev": "0.2.2",
+    "nuxt": "4.7.1",
+    "postgres": "4.4.0",
+    "vite-hub": "0.18.0",
+    "wrangler": "4.177.0"
+  }
+}
