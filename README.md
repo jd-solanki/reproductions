@@ -4,7 +4,7 @@ A Nitro v3 route throws an `HTTPError` with status 429 and a `Retry-After: 60` h
 
 | | |
 | --- | --- |
-| Upstream | not filed yet |
+| Upstream | https://github.com/evloghq/evlog/issues/1485 |
 | `evlog` | 2.42.0 |
 | `nitro` | 3.0.26123000 |
 | `node` / `pnpm` | 24.15.0 / 9.15.4 |
